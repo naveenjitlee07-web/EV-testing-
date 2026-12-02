@@ -1,0 +1,2 @@
+# Chargeasy portfolio
+Upload the contents of this folder to your GitHub repository root. In Settings > Pages choose Deploy from a branch, main, / (root). The site uses relative paths and no build step. All supplied source assets are included. The original SVG is linked in the footer. AI features are proposed concepts, not live integrations. Study figures are reproduced from the supplied design and have not been independently verified.
