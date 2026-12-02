@@ -1,1 +1,1 @@
-Upload index.html to the root of your GitHub Pages repository. All images, CSS and JavaScript are embedded. No assets folder required.
+Upload index.html to the root of your GitHub Pages repository. All images remain embedded. Desktop section headings stick 32px from the viewport top until their section ends. Mobile headings scroll normally.
